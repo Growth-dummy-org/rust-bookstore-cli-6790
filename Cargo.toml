@@ -1,0 +1,6 @@
+[package]
+name = "rust-bookstore-cli-6790"
+version = "0.1.4"
+edition = "2021"
+
+[dependencies]
